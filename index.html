@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Responsive Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <h1 class="logo">MyPortfolio</h1>
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">&#9776;</div>
+            </nav>
+        </div>
+    </header>
+
+    <section id="about" class="about container">
+        <img src="./my photo.jpeg" alt="Profile Picture">
+        <div>
+            <h2>About Me</h2>
+            <p>Hello! I'm Mirrah venkatesan, a front-end developer passionate about building responsive and user-friendly websites.</p>
+        </div>
+    </section>
+
+    <section id="projects" class="projects container">
+        <h2>Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <img src="./pro 1.jpg" alt="Project 1">
+                <h3>Project One</h3>
+                <p>A simple landing page with HTML and CSS.</p>
+            </div>
+            <div class="project-card">
+                <img src="./pro2.jpg" alt="Project 2">
+                <h3>Project Two</h3>
+                <p>A responsive portfolio website using Flexbox.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact container">
+        <h2>Contact Me</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 Mirrah venkatesan</p>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
